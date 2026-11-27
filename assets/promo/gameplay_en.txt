@@ -1,0 +1,54 @@
+VIKING CLASH - Gameplay Guide
+==============================
+
+[Objective]
+Destroy enemy towers and defend your own within a 3-minute countdown.
+Destroying the enemy King Tower instantly grants 3 crowns and immediate
+victory; each Princess Tower destroyed grants 1 crown. When time runs out,
+the side with more crowns wins. On a tie, Sudden Death overtime begins and
+the first scorer wins.
+
+[Elixir System]
+Elixir is the resource used to play cards. It caps at 10 and regenerates
+automatically (1 point every 2.8 seconds), doubling during the final
+60-second Double Elixir phase. Each card costs 2-5 Elixir.
+
+[Cards & Units]
+Your deck holds 8 cards; you hold 4 in hand, and each played card is
+replaced from the deck cycle.
+Troop cards (deploy on your half):
+  - Berserker: high-damage melee shock trooper
+  - Shieldbearer: high-HP frontliner that soaks tower damage
+  - Archer: ranged damage, deployed in pairs
+  - Frost Mage: ranged splash damage that slows enemies
+  - Giant: massive tank that only attacks buildings
+  - Battering Ram: charges the nearest tower and releases Berserkers
+    when destroyed
+  - Wolf Rider: fast striker that beelines for buildings
+  - Fire Thrower: long-range area bombardment
+Spell cards (cast anywhere):
+  - Fireball: area explosion damage
+  - Arrow Rain: wide multi-hit damage
+  - Freeze: freezes all enemy troops and towers in range
+  - Lightning: strikes the 3 highest-HP enemies
+  - Rage: boosts attack & move speed of friendly units in range
+  - Thor's Hammer: devastating ground slam with extreme center damage
+
+[Controls]
+  - Desktop: click a card then click the arena to deploy, or drag the card
+    onto the battlefield. Press P to pause.
+  - Mobile: tap or drag cards onto the battlefield.
+
+[Stages & Progression]
+10 stages with rising enemy AI Elixir regeneration, play intelligence and
+aggression. Stages 5 and 10 are Boss battles featuring uniquely drawn
+Viking chieftains (Frost Giant King / Ember Chieftain) with heavy HP and
+signature abilities. Victories award trophies that unlock further stages;
+campaign progress is saved automatically.
+
+[Strategy Tips]
+  - Keep Elixir in reserve to counter enemy pushes; never dump your hand.
+  - Use Giants/Shieldbearers to tank tower damage while ranged units deal
+    damage from behind.
+  - Spells are your comeback tools: Arrow Rain clears swarms, Lightning
+    snipes tanks, Freeze saves your towers.

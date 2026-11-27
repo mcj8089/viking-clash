@@ -1,0 +1,24 @@
+VIKING CLASH - Game Introduction
+================================
+
+Viking Clash is a real-time card battle tower-defense web game set in the
+world of Norse Vikings. Lead your Viking clan into a fierce 3-minute siege
+in the fjord arena against a rival tribe.
+
+During battle, you play cards in real time from a battle deck of 8 cards,
+spending Elixir that regenerates over time to summon 9 Viking unit types -
+Berserkers, Shieldbearers, Archers, Mages, Giants, Battering Rams and more -
+or to unleash 6 powerful spells: Fireball, Arrow Rain, Freeze, Lightning,
+Rage and Thor's Hammer. Destroy enemy towers and defend your own King Tower.
+The side with more crowns when the timer ends - or the side that destroys
+the King Tower - wins the battle.
+
+The game features 10 stages with gradually increasing difficulty. Later
+stages introduce Viking Boss battles with unique appearances and special
+ability mechanics. Trophies earned from victories unlock new stages. With
+compact 3-minute matches, it is perfect for quick play sessions.
+
+Built on a procedural Canvas 2D art engine, every character, scene and
+effect is originally drawn. Original synthesized sound effects and music
+are included, and both desktop (keyboard & mouse) and mobile (touch)
+controls are fully supported.

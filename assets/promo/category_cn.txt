@@ -1,0 +1,9 @@
+《维京对决》（Viking Clash）所属类目
+========================================
+
+主类目：策略游戏（Strategy）
+子类目：卡牌对战（Card Battle）/ 塔防（Tower Defense）
+题材分类：维京 / 北欧神话（Vikings / Norse Mythology）
+对战形式：单人 PVE 闯关（Real-time PvE Campaign）
+平台分类：HTML5 网页游戏（支持桌面端与移动端）
+年龄分级：全年龄（Everyone）

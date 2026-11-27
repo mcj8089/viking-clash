@@ -1,0 +1,9 @@
+VIKING CLASH - Game Category
+============================
+
+Primary category: Strategy
+Sub-categories: Card Battle / Tower Defense
+Theme: Vikings / Norse Mythology
+Mode: Single-player Real-time PvE Campaign
+Platform: HTML5 Web Game (Desktop & Mobile supported)
+Age rating: Everyone

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Viking Clash — Free Real-Time Card Battle Game</title>
+  <meta name="description" content="Viking Clash is a free browser real-time card battler: deploy Vikings, giants and mages, cast fireballs and lightning, destroy enemy towers in 3-minute duels across 10 arenas. No download, play instantly." />
+  <meta name="keywords" content="viking clash, card battle game, tower rush, real time strategy, clash style game, pvp bot battle, elixir cards, free browser game, no download games, html5 strategy" />
+  <meta name="theme-color" content="#274a2c" />
+  <meta name="author" content="Pipy Games" />
+
+  <!-- Open Graph / 社媒分享预览 -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Viking Clash — Real-Time Card Battles" />
+  <meta property="og:description" content="Deploy Vikings, giants and mages, cast fireballs and lightning, crush enemy towers in 3-minute duels. Free in your browser." />
+  <meta property="og:image" content="assets/images/thumbnail.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Viking Clash — Real-Time Card Battles" />
+  <meta name="twitter:description" content="14 cards, 10 arenas, 2 boss warlords. Free real-time card battler in your browser." />
+  <meta name="twitter:image" content="assets/images/thumbnail.png" />
+
+  <link rel="icon" href="assets/images/logo.png" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/images/logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="src/sdk/sdk-styles.css" />
+</head>
+<body>
+  <!-- 游戏主画布：480x640 逻辑分辨率，自适应缩放 -->
+  <div id="stage">
+    <canvas id="game-canvas"></canvas>
+  </div>
+
+  <!-- 所有 DOM 界面（菜单/HUD/弹窗）由 src/ui/ui.js 生成 -->
+  <div id="ui"></div>
+
+  <!-- 公共 SDK：必须早于游戏模块加载（window.GameSDK / window.SDK_CONFIG） -->
+  <script src="src/sdk/sdk.config.js"></script>
+  <script src="src/sdk/gamesdk.js"></script>
+
+  <!-- 游戏配置：域名锁 / 广告 / 多语言（经典脚本，供 SDK 与游戏共同读取） -->
+  <script src="config/domains.config.js"></script>
+  <script src="config/ads.config.js"></script>
+  <script src="config/locales.js"></script>
+  <script src="config/game.config.js"></script>
+  <script src="config/levels.js"></script>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
